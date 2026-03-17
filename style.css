@@ -1,0 +1,69 @@
+/* --- Style global de la page --- */
+body {
+    font-family: Arial, sans-serif; /* Une police simple et lisible */
+    background-color: #e9ecef; /* Un fond gris très clair */
+    color: #333333; /* Texte gris foncé (plus doux que le noir pur) */
+    padding: 20px;
+}
+
+/* --- Titres --- */
+h1 {
+    text-align: center; /* Centre le grand titre */
+    color: #2c3e50;
+}
+
+h3 {
+    color: #3498db;
+    border-bottom: 2px solid #3498db; /* Ajoute une ligne bleue sous les sous-titres */
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* --- La boîte du formulaire --- */
+form {
+    background-color: #ffffff; /* Fond blanc pour le formulaire */
+    width: 500px; /* Largeur fixe de 500 pixels */
+    margin: 0 auto; /* Astuce magique pour centrer la boîte au milieu de l'écran */
+    padding: 30px; /* Espace à l'intérieur de la boîte */
+    border: 1px solid #cccccc; /* Bordure grise toute simple */
+    border-radius: 8px; /* Arrondit un peu les angles de la boîte */
+}
+
+/* --- Les étiquettes (Textes au-dessus des champs) --- */
+label {
+    font-weight: bold; /* Met le texte en gras */
+}
+
+/* --- Les champs de saisie (texte, email, mot de passe, etc.) --- */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+    width: 100%; /* Le champ prend toute la largeur de la boîte */
+    padding: 10px; /* Espace à l'intérieur du champ pour que le texte respire */
+    margin-top: 5px; /* Petit espace au-dessus du champ */
+    margin-bottom: 15px; /* Espace en dessous pour séparer du prochain élément */
+    border: 1px solid #aaaaaa;
+    border-radius: 4px; /* Coins légèrement arrondis */
+    box-sizing: border-box; /* Empêche le champ de déborder de la boîte */
+}
+
+/* --- Le bouton de validation --- */
+button {
+    background-color: #3498db; /* Bleu */
+    color: white; /* Texte en blanc */
+    padding: 12px 20px;
+    border: none; /* Enlève la bordure par défaut un peu moche */
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer; /* Transforme la souris en petite main au survol */
+    width: 100%; /* Le bouton prend toute la largeur */
+    margin-top: 20px;
+}
+
+/* --- Effet au survol du bouton --- */
+button:hover {
+    background-color: #2980b9; /* Devient un peu plus foncé quand on passe la souris */
+}
